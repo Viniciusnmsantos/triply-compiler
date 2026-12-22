@@ -1,0 +1,29 @@
+// Exemplo completo em Triply: constantes, controle de fluxo e otimização
+int base = 10
+int ajuste = -4
+int limite = base + ajuste * 2   // Otimizado para: 2 (constant folding)
+
+float taxa = 2.5
+string titulo = "=== Contagem Triply ==="
+print(titulo)
+
+int contador = 0
+int acumulador = 0
+
+while (contador < limite and not acumulador == 99) {
+    acumulador += (contador + 1) * 3
+    contador += 1
+}
+
+if (acumulador >= 10 or limite > 0) {
+    print("Acumulador final:")
+    print(acumulador)
+} else {
+    print("Nenhum valor acumulado")
+}
+
+return acumulador
+
+// Código morto (removido automaticamente pelo otimizador)
+int morto = 123
+print(morto)
